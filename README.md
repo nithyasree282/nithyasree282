@@ -13,7 +13,8 @@
 ### IDE and Tools I Use
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/pycharm.png"/>
 
+![LeetCode Stats](https://leetcard.jacoblin.cool/Nithya_282?theme=dark&font=Marcellus)
+
 [![Nithya Sree's Github stats](https://github-readme-activity-graph.vercel.app/graph?username=nithyasree282&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Nithya_282?theme=dark&font=Marcellus)
 
